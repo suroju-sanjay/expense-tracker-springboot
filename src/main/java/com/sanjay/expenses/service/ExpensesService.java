@@ -15,5 +15,7 @@ public interface ExpensesService {
 
 	void deleteExpenses(Integer id);
 
-	Expenses updateExpenses(Integer id);
+
+
+	Expenses updateExpenses(Expenses e);
 }

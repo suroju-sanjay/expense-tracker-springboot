@@ -33,14 +33,14 @@ public class ExpensesServiceImpl implements ExpensesService{
 
 	@Override
 	public void deleteExpenses(Integer id) {
-		// TODO Auto-generated method stub
-		
+		expensesRepo.deleteById(id);
+	
 	}
 
 	@Override
-	public Expenses updateExpenses(Integer id) {
-		// TODO Auto-generated method stub
-		return null;
+	public Expenses updateExpenses(Expenses e) {
+		
+		return expensesRepo.save(e);
 	}
 	
 	
