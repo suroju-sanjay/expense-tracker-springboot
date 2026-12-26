@@ -21,8 +21,8 @@ public class ExpensesServiceImpl implements ExpensesService{
 
 	@Override
 	public Expenses getExpenses(Integer id) {
-		// TODO Auto-generated method stub
-		return null;
+		
+		return expensesRepo.findById(id).orElseThrow();
 	}
 
 	@Override
